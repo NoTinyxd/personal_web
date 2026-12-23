@@ -17,7 +17,7 @@ export default function AboutCard() {
   const oNstatus = data?.discord_status;
   const pfp_hash = data?.discord_user.avatar;
   const pfp = `https://cdn.discordapp.com/avatars/${id}/${pfp_hash}.png`;
-  const birth = new Date("2007-01-01");
+  const birth = new Date("2008-11-13");
   const code = new Date("2025-12-07");
   const [tooltip, setTooltip] = useState("...");
   const calcCode = () => (Date.now() - code) / 31557600000;
