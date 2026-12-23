@@ -112,7 +112,7 @@ export default function Statsfm() {
           >
             {items?.track?.albums?.map((albums) => (
               <div key={albums.id} className="flex items-center gap-2 flex-1 min-w-0">
-                <div className="relative">
+                <div className="relative shrink-0">
                   <Image
                     src={albums.image}
                     width={50}
@@ -125,16 +125,17 @@ export default function Statsfm() {
                   {items.track.name}
                   {/* {platforms[items.platform]}*/}
 
-                  <div className="text-xs">
+                  <div className="text-xs truncate">
                     by{" "}
                     {items?.track?.artists
-                      ?.map((artist) => artist.name)
+                      ?.slice(0,2).map((artist) => artist.name)
                       .join(", ")}
+                    {items?.track?.artists.length > 2 && " & more"}
                   </div>
                 </div>
               </div>
             ))}
-            <div className="text-sm pr-2 gray-500 font-normal whitespace-nowrap shrink-0">
+            <div className="text-sm pr-2 gray-500 font-normal whitespace-nowrap shrink-0 pl-6">
               {Timeago(items.endTime)}
             </div>
           </div>
