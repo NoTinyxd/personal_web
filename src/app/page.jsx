@@ -4,6 +4,7 @@ import AboutCard from "@/components/about";
 import InDevCard from "@/components/indev";
 import Footer from "@/components/footer";
 import { JetBrains_Mono } from "next/font/google";
+import View_Source from "@/components/view_source";
 const mono = JetBrains_Mono({ subsets: ["latin"] });
 
 export default function Home() {
@@ -18,7 +19,8 @@ export default function Home() {
         <div className="w-[550px] max-w-full"><GitCard /></div>
 
       </div>
-      <Footer/>
+      <Footer />
+      <View_Source />
     </div>
 
   )
